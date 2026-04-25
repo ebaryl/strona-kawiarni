@@ -1,0 +1,62 @@
+@import url('https://fonts.cdnfonts.com/css/cremona');
+@import url('https://fonts.cdnfonts.com/css/margesh');
+
+/* font colours
+--color-text-primary: #141414;
+  --color-text-secondary: #262626;
+  --color-text-tertiary: #4E4D4C;
+  --color-bg-primary: #F9F6F2;
+  lzejsze
+  --color-bg-secondary: #F4EEE5;
+  --color-stroke-buttons: #A1A1A1;
+  --color-stroke-cards: #E7E7E7; */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: lightblue;
+    /* font-family: 'Cremona', sans-serif; */
+    font-family: 'Margesh', sans-serif;
+}
+
+h1 {
+    color: navy;
+    margin-left: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    /* margin-left: 500px; */
+    /* margin-right: 500px; */
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+}
+
+ul li {
+    color: black;;
+    padding: 15px 21px;
+}
+
+.podnav {
+    display: flex;
+    margin: 0px 10%;
+    border-radius: 10px;
+    background-color: rgb(255, 254, 244);
+    align-items: center;
+    justify-content: center;;
+    gap: 40px;
+    padding: 20px;
+}
+
+.podnav img {
+    border-radius: 10px;
+}
+
+.podnav h1 {
+    size: 200px;
+    color: rgb(59, 33, 22);
+}
